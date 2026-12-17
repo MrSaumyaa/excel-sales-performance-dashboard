@@ -12,6 +12,10 @@ The workbook contains three sheets:
 - **Sales_Data** — 500 transaction-level records with order date, region, category, product, salesperson, units, price, revenue, cost, and profit.
 - **Read_Me** — instructions and suggested analysis questions.
 
+## Download the workbook
+
+[**Download the Excel Sales Dashboard (.xlsx)**](excel_sales_dashboard_starter.xlsx)
+
 ## Business questions
 
 Use the dashboard to investigate:
@@ -46,7 +50,7 @@ Use the dashboard to investigate:
 
 ## How to use
 
-1. Download `excel_sales_dashboard_starter.xlsx`.
+1. Download the workbook using the link above.
 2. Open it in Microsoft Excel (formula recalculation is enabled).
 3. Review the **Dashboard** sheet.
 4. Inspect and filter the **Sales_Data** sheet.
@@ -79,4 +83,3 @@ excel-sales-performance-dashboard/
 ---
 
 *Beginner portfolio project — built for learning and practice.*
-
